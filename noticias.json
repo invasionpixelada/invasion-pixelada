@@ -1,5 +1,37 @@
 [
   {
+    "title": "Blasphemous II saldrá en móviles en marzo de 2027",
+    "link": "https://uvejuegos.com/noticia/Blasphemous-II-saldra-en-moviles-en-marzo-de-2027/152060",
+    "description": "Sigue los pasos de la primera entrega",
+    "category": "MULTI",
+    "pubDate": "Thu, 03 Dec 2026 10:49:13 +0100",
+    "image": "https://uvejuegos.com/img/noticias/152060/cabecera/blasphemous-II-moviles.jpg"
+  },
+  {
+    "title": "Análisis de\nAeterna Lucis",
+    "link": "https://uvejuegos.com/analisis/Aeterna-Lucis/Analisis-de-Aeterna-Lucis-la-reina-que-prefirio-no-arriesgar/10825/75826",
+    "description": "Análisis de Aeterna Lucis: la reina que prefirió no arriesgar",
+    "category": "MULTI",
+    "pubDate": "Wed, 02 Dec 2026 11:17:02 +0100",
+    "image": "https://uvejuegos.com/img/destacados/analisis/10825/1000347177.jpg"
+  },
+  {
+    "title": "Lanzamientos de diciembre de 2026",
+    "link": "https://uvejuegos.com/articulo/Lanzamientos-de-diciembre-de-2026/1842",
+    "description": "¡Este año ya se acaba, amigos!",
+    "category": "MULTI",
+    "pubDate": "Tue, 01 Dec 2026 17:28:52 +0100",
+    "image": "https://uvejuegos.com/img/destacados/articulos/1842/lanzamientos_diciembre_2026_uvejuegos.jpg"
+  },
+  {
+    "title": "Kirby and the World Beyond recibe fecha de lanzamiento para marzo",
+    "link": "https://uvejuegos.com/noticia/Kirby-and-the-World-Beyond-recibe-fecha-de-lanzamiento-para-marzo/152059",
+    "description": "Recibirá también un par de Joy-Con temáticos de los más adorable",
+    "category": "Switch2",
+    "pubDate": "Tue, 01 Dec 2026 16:58:12 +0100",
+    "image": "https://uvejuegos.com/img/noticias/152059/cabecera/kirby-and-the-world-beyond.jpg"
+  },
+  {
     "title": "PlayStation Plus de diciembre de 2026 comienza mañana",
     "link": "https://uvejuegos.com/noticia/PlayStation-Plus-de-diciembre-de-2026-comienza-manana/152057",
     "description": "Tres juegos que ya llegan pues porque ya estamos en el último mes del año",
@@ -13,7 +45,7 @@
     "description": "Androide tan limpio y hacendoso que se volvió extremista",
     "category": "MULTI",
     "pubDate": "Sun, 29 Nov 2026 23:15:25 +0100",
-    "image": ""
+    "image": "https://uvejuegos.com/img/noticias/152040/cabecera/Cleanser-Man-Boss.jpg"
   },
   {
     "title": "Noticiero #75",
@@ -29,7 +61,7 @@
     "description": "Análisis de The Legend of Zelda: Ocarina of Time, el remake de una obra maestra para Nintendo Switch 2",
     "category": "Switch2",
     "pubDate": "Sat, 28 Nov 2026 17:13:11 +0100",
-    "image": "https://uvejuegos.com/img/destacados/analisis/10824/Ocarina_of_Time.jpg"
+    "image": "https://uvejuegos.com/img/destacados/analisis/10824/Ocarina_of_Time-(1)-(1).jpg"
   },
   {
     "title": "Los Steam Awards cumplen diez años y lo celebran con una categoría especial",
@@ -37,7 +69,7 @@
     "description": "\"Vota bien, y mira a quién\"",
     "category": "MULTI",
     "pubDate": "Sat, 28 Nov 2026 09:42:34 +0100",
-    "image": ""
+    "image": "https://uvejuegos.com/img/noticias/152056/cabecera/images-(9).jpeg"
   },
   {
     "title": "Los torneos de cartas de Pokemon llegan a Murcia gracias a UCAM Esports Club",
@@ -45,7 +77,7 @@
     "description": "Todos los pokémurcianos se reunirán en el Cuartel de Artillería",
     "category": "MULTI",
     "pubDate": "Fri, 27 Nov 2026 08:33:30 +0100",
-    "image": ""
+    "image": "https://uvejuegos.com/img/noticias/152053/cabecera/1000345263.jpg"
   },
   {
     "title": "Battle.Net ofrece descuentos especiales de Black Friday",
@@ -53,7 +85,7 @@
     "description": "Dos juegos bonitos",
     "category": "MULTI",
     "pubDate": "Thu, 26 Nov 2026 22:45:57 +0100",
-    "image": ""
+    "image": "https://uvejuegos.com/img/noticias/152054/cabecera/Vault_Edition_product_browsing_card_1920x1080.jpg"
   },
   {
     "title": "World of Warcraft: Forever tiene un estreno y datos tremebundos",
@@ -61,7 +93,7 @@
     "description": "Forever young, i want to be forever young. Do you really want to live forever? Forever and ever...",
     "category": "PC",
     "pubDate": "Thu, 26 Nov 2026 18:14:41 +0100",
-    "image": ""
+    "image": "https://uvejuegos.com/img/noticias/152055/cabecera/wow_forever_scenic_announce_race.jpg"
   },
   {
     "title": "Análisis de\nPhantom Blade 0",
@@ -69,7 +101,7 @@
     "description": "Análisis de Phantom Blade Zero, un hack and slash increíble que mezcla artes marciales chinas y fantasía oscura",
     "category": "MULTI",
     "pubDate": "Thu, 26 Nov 2026 09:06:43 +0100",
-    "image": ""
+    "image": "https://uvejuegos.com/img/destacados/analisis/10823/1000345244.jpg"
   },
   {
     "title": "Mario Kart World se actualiza para añadir nuevos circuitos y opciones",
@@ -77,7 +109,7 @@
     "description": "Se añaden ocho variantes de circuitos, dos rallies, modo repetición, y multitud de modificaciones",
     "category": "Switch2",
     "pubDate": "Wed, 25 Nov 2026 13:00:03 +0100",
-    "image": ""
+    "image": "https://uvejuegos.com/img/noticias/152052/cabecera/mario-kart-world.jpg"
   },
   {
     "title": "El evento Investor & Demo Day se celebró con éxito en noviembre",
@@ -85,7 +117,7 @@
     "description": "En el espacio de desarrollo de la Casa de Campo se reunió mucha gente",
     "category": "MULTI",
     "pubDate": "Wed, 25 Nov 2026 09:27:22 +0100",
-    "image": ""
+    "image": "https://uvejuegos.com/img/noticias/152049/cabecera/IMG_20261125_085943.jpg"
   },
   {
     "title": "Tras la cancelación, El Tardeo hablará del marketing jugón, con Teresa Núñez y Daniel Acal",
@@ -93,7 +125,7 @@
     "description": "¿Te acuerdas de PlayMania?",
     "category": "MULTI",
     "pubDate": "Wed, 25 Nov 2026 05:02:44 +0100",
-    "image": ""
+    "image": "https://uvejuegos.com/img/noticias/152051/cabecera/image-(1)-(1).jpg"
   },
   {
     "title": "Wave Race: Blue Storm se lanza al agua hoy en Nintendo Classics",
@@ -101,7 +133,7 @@
     "description": "La actualización viene además con una pequeña novedad visual",
     "category": "MULTI",
     "pubDate": "Tue, 24 Nov 2026 11:53:55 +0100",
-    "image": ""
+    "image": "https://uvejuegos.com/img/noticias/152050/cabecera/wave-race-blue-storm.jpg"
   },
   {
     "title": "Análisis de\nKeylocker | Turn Based Cyberpunk Action",
@@ -109,7 +141,7 @@
     "description": "Análisis de Keylocker: Turn Based Cyberpunk Action: una visión retro puesta en el futuro",
     "category": "MULTI",
     "pubDate": "Tue, 24 Nov 2026 09:38:59 +0100",
-    "image": ""
+    "image": "https://uvejuegos.com/img/destacados/analisis/10822/IMG-20261124-WA0000.jpg"
   },
   {
     "title": "1666: Amsterdam estrenará su primer gran expansión en la última luna llena del año",
@@ -125,38 +157,6 @@
     "description": "Juegos de Capcom y Microsoft gustan en Japón, en menor o mayor grado",
     "category": "MULTI",
     "pubDate": "Sat, 21 Nov 2026 06:21:43 +0100",
-    "image": ""
-  },
-  {
-    "title": "Todos los juegos españoles nominados en la historia de los Game Awards",
-    "link": "https://uvejuegos.com/articulo/Todos-los-juegos-espanoles-nominados-en-la-historia-de-los-Game-Awards/1844",
-    "description": "Denshattack! es el sexto juego en entrar en la selecta lista",
-    "category": "MULTI",
-    "pubDate": "Fri, 20 Nov 2026 20:17:56 +0100",
-    "image": "https://uvejuegos.com/img/destacados/articulos/1844/Denshattack_Hero-(2).jpg"
-  },
-  {
-    "title": "Grand Theft Auto VI ya está a la venta, ya regresa el amor y la delincuencia",
-    "link": "https://uvejuegos.com/noticia/Grand-Theft-Auto-VI-ya-esta-a-la-venta-ya-regresa-el-amor-y-la-delincuencia/152043",
-    "description": "¿Preparado para ser el mejor novio del mundo? Mucho mimo y cero lupanar",
-    "category": "MULTI",
-    "pubDate": "Thu, 19 Nov 2026 22:07:37 +0100",
-    "image": "https://uvejuegos.com/img/noticias/152043/cabecera/GTAVI-Cover-Artwork-(1).jpg"
-  },
-  {
-    "title": "Nintendo Switch Sports Resort y el deporte español, con Alex Palau, Isabel Rivero, Andrés Temiño y María Xiao",
-    "link": "https://uvejuegos.com/articulo/Nintendo-Switch-Sports-Resort-y-el-deporte-espanol-con-Alex-Palau-Isabel-Rivero-Andres-Temino-y-Maria-Xiao/1843",
-    "description": "Cuatro campeones nos hablan de la relación deporte-juego",
-    "category": "Switch2",
-    "pubDate": "Thu, 19 Nov 2026 19:32:01 +0100",
-    "image": ""
-  },
-  {
-    "title": "Grand Faith Auto, sátira religiosa, ya en los mejores navegadores de Internet",
-    "link": "https://uvejuegos.com/noticia/Grand-Faith-Auto-satira-religiosa-ya-en-los-mejores-navegadores-de-Internet/152042",
-    "description": "El tráiler incluye gameplay real grabado en un 3DO nativo",
-    "category": "Web",
-    "pubDate": "Thu, 19 Nov 2026 08:47:56 +0100",
-    "image": ""
+    "image": "https://uvejuegos.com/img/noticias/152044/cabecera/zelda-ocarina-of-time-great-deku-tree-and-link.jpg"
   }
 ]
