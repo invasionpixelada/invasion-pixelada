@@ -1,5 +1,12 @@
 [
   {
+    "title": "Sanitarium Enhanced",
+    "link": "https://www.gog.com/en/game/sanitarium_enhanced",
+    "image": "https://images.gog-statics.com/ee94684f4ffe013cc526a1c44ab43b3786bd555c158bd6400d7e2a9295fa9fdc.jpg",
+    "releaseDate": "2026.12.15",
+    "category": "GOG"
+  },
+  {
     "title": "Shutter Story",
     "link": "https://www.gog.com/en/game/shutter_story",
     "image": "https://images.gog-statics.com/d57250efeee56c50bd827172e725fe3e88791f5837a0f48b0bc24f38b81176bf.jpg",
@@ -11,6 +18,13 @@
     "link": "https://www.gog.com/en/game/usual_june",
     "image": "https://images.gog-statics.com/0a7d5ba59adb03398c2590fc55bb8c9151f7472ab1363f834558e0b738259f0b.jpg",
     "releaseDate": "2027.01.20",
+    "category": "GOG"
+  },
+  {
+    "title": "Eyes Of The ElderWood",
+    "link": "https://www.gog.com/en/game/eyes_of_the_elderwood",
+    "image": "https://images.gog-statics.com/f5d3d3c652164d83746f710d6a0392469d81c90d2caea3ed67b2e796871a5afc.jpg",
+    "releaseDate": "2027.01.29",
     "category": "GOG"
   }
 ]
