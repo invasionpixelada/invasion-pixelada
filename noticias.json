@@ -1,7 +1,47 @@
 [
   {
-    "title": "Inaugurada exposición de la GameJam Madrid Crea VIII, sobre artesanos y tenderos",
-    "link": "https://uvejuegos.com/noticia/Inaugurada-exposicion-de-la-GameJam-Madrid-Crea-VIII-sobre-artesanos-y-tenderos/152069",
+    "title": "The Duskbloods llegará finalmente en marzo de 2027",
+    "link": "https://uvejuegos.com/noticia/The-Duskbloods-llegara-finalmente-en-marzo-de-2027/152074",
+    "description": "Tendrá también amiibo, edición coleccionista y consola tematizada.",
+    "category": "Switch2",
+    "pubDate": "Fri, 11 Dec 2026 11:22:46 +0100",
+    "image": "https://uvejuegos.com/img/noticias/152074/cabecera/the-duskbloods.jpg"
+  },
+  {
+    "title": "Bioshock regresa al mundo con dos proyectos revelados en The Game Awards 2026",
+    "link": "https://uvejuegos.com/noticia/Bioshock-regresa-al-mundo-con-dos-proyectos-revelados-en-The-Game-Awards-2026/152073",
+    "description": "El Faro siempre está encendido",
+    "category": "MULTI",
+    "pubDate": "Fri, 11 Dec 2026 04:39:46 +0100",
+    "image": "https://uvejuegos.com/img/noticias/152073/cabecera/ss_0cf6c046d0484f1648dfcc2a05edef9ddcaff213.1920x1080.jpg"
+  },
+  {
+    "title": "Bandai Namco revela Tales of the Abyss Reprise en la gala The Game Awards '26",
+    "link": "https://uvejuegos.com/noticia/Bandai-Namco-revela-Tales-of-the-Abyss-Reprise-en-la-gala-The-Game-Awards-26/152072",
+    "description": "Un remake de un título de 2005",
+    "category": "MULTI",
+    "pubDate": "Fri, 11 Dec 2026 02:38:56 +0100",
+    "image": "https://uvejuegos.com/img/noticias/152072/cabecera/ss_e0d0cf60036c3e9500e24488222d181a1787f8a7.1920x1080.jpg"
+  },
+  {
+    "title": "Veera, tropelía juvenil en la India mitológica, es revelado en The Game Awards",
+    "link": "https://uvejuegos.com/noticia/Veera-tropelia-juvenil-en-la-India-mitologica-es-revelado-en-The-Game-Awards/152071",
+    "description": "Premier mundial de un juego de unos niños que mataron a Dios",
+    "category": "PC",
+    "pubDate": "Fri, 11 Dec 2026 02:10:00 +0100",
+    "image": "https://uvejuegos.com/img/noticias/152071/cabecera/ss_bca6d24f2fb7f43defd2b927a5b089d3f4283acf.1920x1080.jpg"
+  },
+  {
+    "title": "Sonic 4: La película se muestra en su primer tráiler, con Amy Rose en pantalla",
+    "link": "https://uvejuegos.com/noticia/Sonic-4-La-pelicula-se-muestra-en-su-primer-trailer-con-Amy-Rose-en-pantalla/152070",
+    "description": "Tráiler disponible tanto en inglés como en español, pero no en idioma erizo",
+    "category": "MULTI",
+    "pubDate": "Fri, 11 Dec 2026 01:18:59 +0100",
+    "image": "https://uvejuegos.com/img/noticias/152070/cabecera/sonic-4-trailer-sonic-amy-rose-4.jpg"
+  },
+  {
+    "title": "Inaugurada exposición de la Game Jam Madrid Crea VIII, sobre artesanos y tenderos",
+    "link": "https://uvejuegos.com/noticia/Inaugurada-exposicion-de-la-Game-Jam-Madrid-Crea-VIII-sobre-artesanos-y-tenderos/152069",
     "description": "Todos podemos asistir de manera gratuita",
     "category": "PC",
     "pubDate": "Thu, 10 Dec 2026 16:07:05 +0100",
@@ -37,7 +77,7 @@
     "description": "Análisis de Shrek 2 Remastered: un recuerdo borroso",
     "category": "MULTI",
     "pubDate": "Tue, 08 Dec 2026 10:26:11 +0100",
-    "image": "https://uvejuegos.com/img/destacados/analisis/10826/bezijwv4q4op4wu8cbrn.jpeg"
+    "image": "https://uvejuegos.com/img/destacados/analisis/10826/bezijwv4q4op4wu8cbrn.jpg"
   },
   {
     "title": "Hela: of Mice & Magic ya está a la venta, con suecos ratones y ancianas agotadas",
@@ -77,7 +117,7 @@
     "description": "Warhammer 40,000: Dawn of War IV - La gloria del Emperador vuelve al campo de batalla",
     "category": "PC",
     "pubDate": "Fri, 04 Dec 2026 11:30:10 +0100",
-    "image": "https://uvejuegos.com/img/destacados/analisis/10828/DOW_IV_KEYART_250701_3840x2160_BR.jpg"
+    "image": "https://uvejuegos.com/img/destacados/analisis/10828/DOW_IV_KEYART_250701_3840x2160_B.jpg"
   },
   {
     "title": "Horror Game Awards 2026 premian a las mejores obras de susto y muerte del año",
@@ -118,45 +158,5 @@
     "category": "MULTI",
     "pubDate": "Wed, 02 Dec 2026 11:17:02 +0100",
     "image": "https://uvejuegos.com/img/destacados/analisis/10825/1000347177.jpg"
-  },
-  {
-    "title": "Lanzamientos de diciembre de 2026",
-    "link": "https://uvejuegos.com/articulo/Lanzamientos-de-diciembre-de-2026/1842",
-    "description": "¡Este año ya se acaba, amigos!",
-    "category": "MULTI",
-    "pubDate": "Tue, 01 Dec 2026 17:28:52 +0100",
-    "image": "https://uvejuegos.com/img/destacados/articulos/1842/lanzamientos_diciembre_2026_uvejuegos.jpg"
-  },
-  {
-    "title": "Kirby and the World Beyond recibe fecha de lanzamiento para marzo",
-    "link": "https://uvejuegos.com/noticia/Kirby-and-the-World-Beyond-recibe-fecha-de-lanzamiento-para-marzo/152059",
-    "description": "Recibirá también un par de Joy-Con temáticos de los más adorable",
-    "category": "Switch2",
-    "pubDate": "Tue, 01 Dec 2026 16:58:12 +0100",
-    "image": "https://uvejuegos.com/img/noticias/152059/cabecera/kirby-and-the-world-beyond.jpg"
-  },
-  {
-    "title": "PlayStation Plus de diciembre de 2026 comienza mañana",
-    "link": "https://uvejuegos.com/noticia/PlayStation-Plus-de-diciembre-de-2026-comienza-manana/152057",
-    "description": "Tres juegos que ya llegan pues porque ya estamos en el último mes del año",
-    "category": "MULTI",
-    "pubDate": "Mon, 30 Nov 2026 16:56:33 +0100",
-    "image": "https://uvejuegos.com/img/noticias/152057/cabecera/9a95c8f209ceca9fc24224aa41c54a5a6228210e-scaled.jpeg"
-  },
-  {
-    "title": "Mega Man: Override revela a Cleanse Man, creado por los fans",
-    "link": "https://uvejuegos.com/noticia/Mega-Man-Override-revela-a-Cleanse-Man-creado-por-los-fans/152040",
-    "description": "Androide tan limpio y hacendoso que se volvió extremista",
-    "category": "MULTI",
-    "pubDate": "Sun, 29 Nov 2026 23:15:25 +0100",
-    "image": "https://uvejuegos.com/img/noticias/152040/cabecera/Cleanser-Man-Boss.jpg"
-  },
-  {
-    "title": "Noticiero #75",
-    "link": "https://uvejuegos.com/articulo/Noticiero-75/1820",
-    "description": "Hablamos de Mega Man, Sega y Amanita Design",
-    "category": "MULTI",
-    "pubDate": "Sun, 29 Nov 2026 21:12:33 +0100",
-    "image": "https://uvejuegos.com/img/destacados/articulos/1820/image-1.png"
   }
 ]
