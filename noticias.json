@@ -1,5 +1,21 @@
 [
   {
+    "title": "Sale Monstruoterapia, un juego ideado por niños que están pasando por un proceso oncológico",
+    "link": "https://uvejuegos.com/noticia/Sale-Monstruoterapia-un-juego-ideado-por-ninos-que-estan-pasando-por-un-proceso-oncologico/152100",
+    "description": "Las ventas irán destinadas a los proyectos de Club Juegaterapia",
+    "category": "PC",
+    "pubDate": "Fri, 18 Dec 2026 19:42:57 +0100",
+    "image": "https://uvejuegos.com/img/noticias/152100/cabecera/monstruo_1.jpg"
+  },
+  {
+    "title": "Dizzy, huevo aventurero de los Olivers Twins, regresará con un ovoide recopilatorio",
+    "link": "https://uvejuegos.com/noticia/Dizzy-huevo-aventurero-de-los-Olivers-Twins-regresara-con-un-ovoide-recopilatorio/152013",
+    "description": "El regalo ideal para un huevo de cuarenta años",
+    "category": "MD",
+    "pubDate": "Fri, 18 Dec 2026 18:43:40 +0100",
+    "image": "https://uvejuegos.com/img/noticias/152013/cabecera/1280x720-(1).jpg"
+  },
+  {
     "title": "La próxima semana veremos el primer tráiler de la película de The Legend of Zelda",
     "link": "https://uvejuegos.com/noticia/La-proxima-semana-veremos-el-primer-trailer-de-la-pelicula-de-The-Legend-of-Zelda/152099",
     "description": "Previsiblemente conoceremos también el reparto completo",
@@ -14,14 +30,6 @@
     "category": "MULTI",
     "pubDate": "Fri, 18 Dec 2026 07:05:02 +0100",
     "image": "https://uvejuegos.com/img/noticias/152097/cabecera/532a01dff580119188765295fb6c6794.jpg"
-  },
-  {
-    "title": "Sanitarium Enhanced, horror médico de DreamForge, ya está a la venta",
-    "link": "https://uvejuegos.com/noticia/Sanitarium-Enhanced-horror-medico-de-DreamForge-ya-esta-a-la-venta/152096",
-    "description": "Has perdido la memoria y estás atrapado en un enfermizo hospital",
-    "category": "MULTI",
-    "pubDate": "Thu, 17 Dec 2026 22:49:22 +0100",
-    "image": "https://uvejuegos.com/img/noticias/152096/cabecera/maxresdefault-(4).jpg"
   },
   {
     "title": "Muramasa: Revenant Blades enseña a Momohime, Kisuke, Okoi y Arashimaru en acción",
@@ -150,13 +158,5 @@
     "category": "MULTI",
     "pubDate": "Sat, 12 Dec 2026 20:21:37 +0100",
     "image": "https://uvejuegos.com/img/noticias/152084/cabecera/P6-Protag_12-10-26-1024x576.jpg"
-  },
-  {
-    "title": "Spyro: A Realm Beyond enseña escamosas verdades en The Game Awards 2026",
-    "link": "https://uvejuegos.com/noticia/Spyro-A-Realm-Beyond-ensena-escamosas-verdades-en-The-Game-Awards-2026/152082",
-    "description": "No sólo es volar, también hay peleas, saltos y aventuras",
-    "category": "MULTI",
-    "pubDate": "Sat, 12 Dec 2026 19:08:56 +0100",
-    "image": "https://uvejuegos.com/img/noticias/152082/cabecera/ss_a2fba6dbd4385a271f8a54482ac4e5fa64059b81.1920x1080.jpg"
   }
 ]
