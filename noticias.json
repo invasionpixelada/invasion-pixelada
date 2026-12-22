@@ -1,11 +1,19 @@
 [
   {
+    "title": "Nintendo presenta el primer tráiler de la película de The Legend of Zelda",
+    "link": "https://uvejuegos.com/noticia/Nintendo-presenta-el-primer-trailer-de-la-pelicula-de-The-Legend-of-Zelda/152105",
+    "description": "Por fin se revelan más miembros del reparto de la película",
+    "category": "MULTI",
+    "pubDate": "Tue, 22 Dec 2026 16:50:31 +0100",
+    "image": "https://uvejuegos.com/img/noticias/152105/cabecera/the-legend-of-zelda-pelicula-link.jpg"
+  },
+  {
     "title": "La intrépida Hornet navega entre lamentos desconocidos en la expansión de Hollow Knight: Silksong",
     "link": "https://uvejuegos.com/noticia/La-intrepida-Hornet-navega-entre-lamentos-desconocidos-en-la-expansion-de-Hollow-Knight-Silksong/152104",
     "description": "Hollow Knight: Silksong - Sea of Sorrow es gratuito para todos",
     "category": "MULTI",
     "pubDate": "Tue, 22 Dec 2026 06:30:44 +0100",
-    "image": "https://uvejuegos.com/img/web/no-avatar.png"
+    "image": "https://uvejuegos.com/img/noticias/152104/cabecera/hollow-knight-silksong-sea-of-so.jpg"
   },
   {
     "title": "Steam ofrece descuentos felices para la Navidad de 2026",
@@ -150,13 +158,5 @@
     "category": "MULTI",
     "pubDate": "Tue, 15 Dec 2026 12:18:59 +0100",
     "image": "https://uvejuegos.com/img/destacados/articulos/2846/IMG-20261214-WA0009.jpg"
-  },
-  {
-    "title": "Resident Evil Fragments será una antología de animación humana y horror biológico",
-    "link": "https://uvejuegos.com/noticia/Resident-Evil-Fragments-sera-una-antologia-de-animacion-humana-y-horror-biologico/152088",
-    "description": "Anunciado en The Game Awards 2026",
-    "category": "MULTI",
-    "pubDate": "Tue, 15 Dec 2026 11:15:33 +0100",
-    "image": "https://uvejuegos.com/img/noticias/152088/cabecera/share_re.jpg"
   }
 ]
